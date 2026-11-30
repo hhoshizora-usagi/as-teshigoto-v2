@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>合同会社アス｜あしたの景色を、手でつくる。</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F8F4EB;--paper2:#F0E9DA;--ink:#1C2B3A;--soft:#465A6E;--ochre:#C08A3E;--coral:#E2806A;--line:rgba(28,43,58,.15)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;line-height:1.95;letter-spacing:.02em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(rgba(28,43,58,.05) 1px,transparent 1px);background-size:5px 5px;z-index:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px;position:relative;z-index:1}
+h1,h2,h3{font-family:"Zen Maru Gothic",sans-serif;line-height:1.55;font-weight:700}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:50;background:rgba(248,244,235,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{display:flex;align-items:center;gap:12px;font-family:"Zen Maru Gothic";font-weight:700;font-size:19px;letter-spacing:.08em}
+.logo .mk{width:42px;height:42px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.logo .mk svg{width:22px;height:22px}
+nav{display:flex;gap:30px;font-size:14px;letter-spacing:.08em;color:var(--soft)}
+nav a:hover{color:var(--ink)}
+.pill{background:var(--ink);color:var(--paper);border-radius:999px;padding:13px 30px;font-size:14px;letter-spacing:.08em;font-weight:500;transition:.25s;display:inline-block}
+.pill:hover{background:var(--ochre);transform:translateY(-2px)}
+.hero{padding:96px 0 80px;position:relative}
+.hero .lead{font-size:13px;letter-spacing:.3em;color:var(--ochre);font-weight:700;margin-bottom:26px}
+.hero h1{font-size:clamp(34px,6vw,68px);font-weight:900;letter-spacing:.02em}
+.hero h1 .accent{position:relative;display:inline-block}
+.hero h1 .accent svg{position:absolute;left:-6%;bottom:-12px;width:112%;height:auto}
+.hero p{margin-top:34px;color:var(--soft);max-width:34em;font-size:15.5px}
+.hero .visual{margin-top:60px;display:grid;grid-template-columns:1.5fr 1fr;gap:26px}
+.ph{border-radius:42px;position:relative;overflow:hidden;box-shadow:0 24px 60px -30px rgba(28,43,58,.45)}
+.ph.p1{aspect-ratio:4/3;background:linear-gradient(140deg,#E9DCC4,#C9B48C 55%,#A98C5F)}
+.ph.p2{aspect-ratio:1/1.24;background:linear-gradient(160deg,#DCE3E8,#9FB3C4 60%,#6E8699)}
+.ph::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 20% 0%,rgba(255,255,255,.5),transparent 62%)}
+.tape{position:absolute;width:120px;height:36px;background:rgba(224,199,150,.8);border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.tape.t1{top:-14px;left:28px;transform:rotate(-6deg)}
+.tape.t2{top:-12px;right:34px;transform:rotate(5deg)}
+.note{position:absolute;bottom:22px;left:22px;background:var(--paper);border-radius:999px;padding:10px 20px;font-family:"Zen Maru Gothic";font-size:13px;color:var(--soft);box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
+section{padding:84px 0;position:relative}
+.snum{display:inline-flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.3em;color:var(--ochre);font-weight:700;margin-bottom:20px}
+.snum .dot{width:9px;height:9px;border-radius:50%;background:var(--coral)}
+h2{font-size:clamp(26px,3.6vw,40px);letter-spacing:.03em}
+.sub{margin-top:22px;color:var(--soft);max-width:36em;font-size:15.5px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.card{background:#fff;border-radius:36px;padding:28px;box-shadow:0 20px 46px -30px rgba(28,43,58,.5);transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 56px -28px rgba(28,43,58,.55)}
+.card .thumb{aspect-ratio:4/3;border-radius:28px;margin-bottom:22px}
+.card .thumb.a{background:linear-gradient(150deg,#EADCC5,#B79F73)}
+.card .thumb.b{background:linear-gradient(150deg,#D8DEE2,#8D9AA6)}
+.card .thumb.c{background:linear-gradient(150deg,#E7D5C6,#B08D78)}
+.card h3{font-size:17px;margin-bottom:8px}
+.card p{font-size:13.5px;color:var(--soft);line-height:1.85}
+.card .cat{display:inline-block;margin-top:16px;font-size:11.5px;letter-spacing:.18em;color:var(--ochre);border:1px solid var(--line);border-radius:999px;padding:4px 14px}
+.band{background:var(--ink);color:var(--paper);border-radius:52px;padding:70px 60px;margin:0 26px}
+.band h2{color:var(--paper)}
+.band .snum{color:var(--coral)}
+.band .sub{color:rgba(248,244,235,.72)}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px}
+.skill{background:rgba(248,244,235,.07);border:1px solid rgba(248,244,235,.16);border-radius:28px;padding:26px 22px}
+.skill .no{font-size:11px;letter-spacing:.2em;color:var(--coral);margin-bottom:12px}
+.skill h3{font-size:15.5px;color:var(--paper);margin-bottom:8px}
+.skill p{font-size:12.5px;color:rgba(248,244,235,.65);line-height:1.8}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:52px;counter-reset:s}
+.step{position:relative;padding-top:66px}
+.step .num{position:absolute;top:0;left:0;width:52px;height:52px;border-radius:50%;background:var(--paper2);border:1px solid var(--line);display:grid;place-items:center;font-family:"Zen Maru Gothic";font-weight:700;color:var(--ochre)}
+.step h3{font-size:16px;margin-bottom:8px}
+.step p{font-size:13.5px;color:var(--soft);line-height:1.85}
+.info{display:grid;grid-template-columns:1fr 1.2fr;gap:26px;margin-top:52px}
+.info .photo{border-radius:40px;background:linear-gradient(160deg,#E4D8C2,#B49B74);min-height:260px;box-shadow:0 24px 56px -32px rgba(28,43,58,.5)}
+.info table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}
+.info tr{border-bottom:1px solid var(--line)}
+.info td{padding:16px 6px;vertical-align:top}
+.info td:first-child{width:7em;color:var(--ochre);font-weight:700;font-size:12.5px;letter-spacing:.12em}
+.cta{text-align:center;padding:90px 0 100px}
+.cta h2{font-size:clamp(24px,3.4vw,36px)}
+.cta p{margin-top:20px;color:var(--soft)}
+.cta .mail{display:inline-block;margin-top:34px;font-size:13px;color:var(--soft);letter-spacing:.1em;border-bottom:1px dashed var(--line);padding-bottom:4px}
+footer{border-top:1px solid var(--line);padding:44px 0 56px;font-size:12.5px;color:var(--soft)}
+.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.badge{position:fixed;left:18px;bottom:18px;z-index:60;background:var(--ink);color:var(--paper);font-size:11px;letter-spacing:.1em;border-radius:999px;padding:9px 18px;opacity:.9}
+@media(max-width:860px){
+nav{display:none}
+.hero{padding:64px 0 48px}
+.hero .visual{grid-template-columns:1fr}
+.cards,.skills,.steps,.info{grid-template-columns:1fr}
+.band{margin:0 14px;padding:48px 26px;border-radius:36px}
+.wrap{padding:0 18px}
+section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<div class="badge">デザイン候補｜丸みブラッシュアップ版</div>
+<header><div class="wrap hd">
+<div class="logo"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="#F8F4EB" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="6"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></span>合同会社アス</div>
+<nav><a href="#omoi">思い</a><a href="#shigoto">仕事</a><a href="#dekiru">できること</a><a href="#susume">進め方</a><a href="#jimusho">事務所</a></nav>
+<a class="pill" href="#contact">ご相談</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div class="lead">DESIGN OFFICE — SAKAI, OSAKA</div>
+<h1>あしたの景色を、<br><span class="accent">手でつくる。<svg viewBox="0 0 300 24" fill="none"><path d="M4 16C60 6 150 5 296 13" stroke="#E2806A" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
+<p>合同会社アスは、大阪・堺の小さなデザイン事務所です。紙の手ざわりも、画面の手ざわりも。誰かの手から、次の誰かの手へ渡っていく形を、ひとつずつ丁寧に描いています。</p>
+<div class="visual">
+<div class="ph p1"><span class="tape t1"></span><span class="note">紙えらびが、すき。</span></div>
+<div class="ph p2"><span class="tape t2"></span><span class="note">いつもの机。</span></div>
+</div>
+</div></div>
+
+<section id="omoi"><div class="wrap">
+<div class="snum"><span class="dot"></span>01 &nbsp;/&nbsp; 思い</div>
+<h2>「伝わる」を、いちばん近くで。</h2>
+<p class="sub">派手に目立つことより、手に取った人が少しほっとすること。言葉にならない気持ちを、形でそっと支える。そんな仕事ができたらいいな、と思っています。</p>
+</div></section>
+
+<section id="shigoto"><div class="wrap">
+<div class="snum"><span class="dot"></span>02 &nbsp;/&nbsp; 仕事</div>
+<h2>つくってきたもの</h2>
+<div class="cards">
+<div class="card"><div class="thumb a"></div><h3>土屋刃物製作所</h3><p>三代続く堺の刃物工房。包みを開けたときの「しん」とした空気まで、ロゴと包装で支えました。</p><span class="cat">LOGO / PACKAGE</span></div>
+<div class="card"><div class="thumb b"></div><h3>喫茶 灯</h3><p>路地裏の小さな喫茶店。常連さんの顔を思い浮かべながら、看板とメニューを組んでいます。</p><span class="cat">SIGN / PRINT</span></div>
+<div class="card"><div class="thumb c"></div><h3>香舗 ほのか</h3><p>香りの記憶を扱うお店。香りは見えないものだからこそ、パッケージの手ざわりで語りました。</p><span class="cat">BRAND / WEB</span></div>
+</div>
+<p class="sub" style="margin-top:34px;font-size:13px">※ここに載せている制作例は、デザイン検討用の仮のものです。</p>
+</div></section>
+
+<div class="band" id="dekiru">
+<div class="snum"><span class="dot"></span>03 &nbsp;/&nbsp; できること</div>
+<h2>手でできて、<br>説明できること。</h2>
+<p class="sub">どうしてこの色なのか、どうしてこの余白なのか。ひとつずつ言葉にできるデザインだけを、お渡しします。</p>
+<div class="skills">
+<div class="skill"><div class="no">01</div><h3>ロゴ・VI</h3><p>看板から名刺まで、ぶれない軸をつくります。</p></div>
+<div class="skill"><div class="no">02</div><h3>パッケージ</h3><p>開けたときの余韻まで、設計します。</p></div>
+<div class="skill"><div class="no">03</div><h3>刷り物</h3><p>紙とインクを選ぶところから一緒に。</p></div>
+<div class="skill"><div class="no">04</div><h3>Web</h3><p>紙の考え方を、画面に置きなおします。</p></div>
+</div>
+</div>
+
+<section id="susume"><div class="wrap">
+<div class="snum"><span class="dot"></span>04 &nbsp;/&nbsp; 進め方</div>
+<h2>四つの手順で。</h2>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>聞く</h3><p>お店に行って、話を聞きます。言葉になっていないところも、いっしょに拾います。</p></div>
+<div class="step"><div class="num">2</div><h3>描く</h3><p>手でラフを描いて、方向をふたつ三つ、並べて見てもらいます。</p></div>
+<div class="step"><div class="num">3</div><h3>試す</h3><p>本番の紙に刷って、光の下で確かめます。画面だけでは分からないから。</p></div>
+<div class="step"><div class="num">4</div><h3>渡す</h3><p>データと手ざわりの両方を、使う人の手元まで届けます。</p></div>
+</div>
+</div></section>
+
+<section id="jimusho"><div class="wrap">
+<div class="snum"><span class="dot"></span>05 &nbsp;/&nbsp; 事務所</div>
+<h2>大阪・堺の、小さな机から。</h2>
+<div class="info">
+<div class="photo"></div>
+<table><tbody>
+<tr><td>社名</td><td>合同会社アス</td></tr>
+<tr><td>代表</td><td>藤島 大地</td></tr>
+<tr><td>所在地</td><td>〒590-0950<br>大阪府堺市堺区甲斐町西三丁4番4-40 1A号</td></tr>
+<tr><td>業務</td><td>ロゴ・VI／パッケージ／刷り物／Web の企画・デザイン</td></tr>
+</tbody></table>
+</div>
+</div></section>
+
+<div class="cta" id="contact"><div class="wrap">
+<h2>まずは、聞かせてください。</h2>
+<p>「こんなふうにしたい」でも、「なんとなく変えたい」でも。<br>お話を伺うところから、始めます。</p>
+<a class="pill" href="mailto:info@example.jp" style="margin-top:34px">ご相談はこちら</a><br>
+<span class="mail">info@example.jp（仮）</span>
+</div></div>
+
+<footer><div class="wrap foot">
+<span>© 合同会社アス</span>
+<span>このページはデザイン候補です。社名・代表名・住所以外は仮の内容です。</span>
+</div></footer>
+</body>
+</html>

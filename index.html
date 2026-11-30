@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>合同会社アス｜デザイン候補</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F8F4EB;--ink:#1C2B3A;--soft:#465A6E;--ochre:#C08A3E;--line:rgba(28,43,58,.15)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;line-height:1.9;letter-spacing:.02em;-webkit-font-smoothing:antialiased;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(rgba(28,43,58,.05) 1px,transparent 1px);background-size:5px 5px;z-index:0}
+.wrap{max-width:1000px;margin:0 auto;padding:64px 26px 90px;position:relative;z-index:1}
+h1,h2,h3{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.lead{font-size:12px;letter-spacing:.3em;color:var(--ochre);font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(28px,4.5vw,42px);letter-spacing:.02em}
+.sub{margin-top:18px;color:var(--soft);font-size:14.5px}
+.pick{display:block;margin-top:48px;background:#fff;border-radius:40px;padding:34px;box-shadow:0 26px 60px -34px rgba(28,43,58,.55);transition:.3s}
+.pick:hover{transform:translateY(-5px);box-shadow:0 34px 70px -32px rgba(28,43,58,.6)}
+.pick .top{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.tag{font-size:11px;letter-spacing:.18em;border-radius:999px;padding:6px 16px;background:var(--ochre);color:#fff;font-weight:700}
+.tag.soon{background:transparent;color:var(--soft);border:1px dashed var(--line)}
+.pick h2{font-size:22px}
+.pick p{margin-top:12px;color:var(--soft);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+.mini{background:#fff;border-radius:30px;padding:24px;box-shadow:0 18px 44px -32px rgba(28,43,58,.5);opacity:.75}
+.mini h3{font-size:15.5px;margin-bottom:6px;color:var(--soft)}
+.mini p{font-size:12.5px;color:var(--soft);opacity:.85}
+.mini .tag{margin-bottom:12px;display:inline-block;font-size:10.5px}
+.sec{display:flex;align-items:center;gap:12px;margin-top:54px;font-size:12px;letter-spacing:.25em;color:var(--ochre);font-weight:700}
+.sec span{width:9px;height:9px;border-radius:50%;background:var(--ochre)}
+footer{margin-top:64px;font-size:12px;color:var(--soft);border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.wrap{padding:44px 18px 70px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="lead">合同会社アス &nbsp;/&nbsp; DESIGN CANDIDATES</div>
+<h1>デザイン候補</h1>
+<p class="sub">1ページのサイトデザイン候補です。ブラッシュアップ版を進めています。</p>
+
+<div class="sec"><span></span>進行中</div>
+<a class="pick" href="designs/teshigoto-v2.html">
+<div class="top"><span class="tag">ブラッシュアップ版</span><h2>手しごと v2（全体に丸み）</h2></div>
+<p>原案「手しごと」に、全体の丸みを加えた版です。角をやわらげ、写真・カード・ボタンを丸くまとめました。→ クリックで表示</p>
+</a>
+
+<div class="sec"><span></span>これまでの候補（現在準備中）</div>
+<div class="grid">
+<div class="mini"><span class="tag soon">準備中</span><h3>原案「手しごと」</h3><p>生成りの紙・マスキングテープ・手描きの線。</p></div>
+<div class="mini"><span class="tag soon">準備中</span><h3>A案「静寂」</h3><p>明朝体・縦書き・余白の多いモノクロ案。</p></div>
+<div class="mini"><span class="tag soon">準備中</span><h3>B案「光」</h3><p>写真全面・極太ゴシック・コーラルの案。</p></div>
+<div class="mini"><span class="tag soon">準備中</span><h3>C案「構造」</h3><p>グリッドが見える・等幅ラベルの案。</p></div>
+</div>
+
+<footer>※社名・代表名・住所以外は仮の内容です。写真はイメージです。</footer>
+</div>
+</body>
+</html>
