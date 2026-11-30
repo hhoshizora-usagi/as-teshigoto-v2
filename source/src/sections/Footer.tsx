@@ -1,15 +1,16 @@
 import { Mark } from '@/components/Hand';
-import { HandLoop } from '@/components/HandLoop';
+import { useState } from 'react';
+import { MenuCircle } from '@/components/MenuCircle';
 import { footerMenu } from '@/data/menu';
 
 
 
 export default function Footer() {
+  const [hovered, setHovered] = useState<string | null>(null);
   return (
     <footer className="mx-3 rounded-t-[40px] bg-paper md:mx-6 md:rounded-t-[56px]">
       <div className="mx-auto max-w-[1240px] px-4 pb-10 pt-12 md:px-10 md:pb-12 md:pt-14">
-      <div className="relative grid gap-10 px-7 py-10 md:grid-cols-[1.2fr_1fr] md:px-12 md:py-12">
-        <HandLoop radius={44} className="text-coral" />
+      <div className="relative grid gap-10 px-1 py-2 md:grid-cols-[1.2fr_1fr] md:px-0">
         <div>
           <a href="#top" className="focus-ring inline-flex items-center gap-2 rounded-md text-ink">
             <Mark className="h-9 w-9" />
@@ -20,12 +21,13 @@ export default function Footer() {
           </address>
         </div>
         <nav aria-label="フッターナビゲーション">
-          <ul className="grid grid-cols-3 gap-x-6 gap-y-3 font-body text-sm">
+          <ul className="grid grid-cols-3 gap-x-6 gap-y-4 font-body text-sm">
             {footerMenu.map((l) => (
-              <li key={l.id}>
-                <a href={`#${l.id}`} className="focus-ring rounded-sm text-ink-2 transition-colors duration-150 hover:text-ink hover:underline hover:decoration-ochre hover:decoration-2 hover:underline-offset-4">
+              <li key={l.id} className="relative w-fit" onMouseEnter={() => setHovered(l.id)} onMouseLeave={() => setHovered(null)} onFocus={() => setHovered(l.id)} onBlur={() => setHovered(null)}>
+                <a href={`#${l.id}`} className="focus-ring relative z-10 rounded-sm px-1 text-ink-2 transition-colors duration-150 hover:text-ink">
                   {l.label}
                 </a>
+                <MenuCircle id={l.id} show={hovered === l.id} />
               </li>
             ))}
           </ul>

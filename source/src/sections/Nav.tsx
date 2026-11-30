@@ -1,14 +1,14 @@
 import { useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
-import { Mark, Circle } from '@/components/Hand';
+import { Mark } from '@/components/Hand';
+import { MenuCircle } from '@/components/MenuCircle';
 import { headerMenu } from '@/data/menu';
-import { HandLoop } from '@/components/HandLoop';
 
 
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState<string | null>(null);
+  const [hovered, setHovered] = useState<string | null>(null);
 
   // highlight the menu item of the section currently on screen
   useEffect(() => {
@@ -45,7 +45,6 @@ export default function Nav() {
         }`}
         style={{ backgroundColor: scrolled ? 'oklch(98.4% 0.013 85 / 0.9)' : 'transparent' }}
       >
-        <HandLoop radius={34} className="text-coral" />
       <nav className="relative flex h-16 items-center justify-between pl-6 pr-3 md:pl-8" aria-label="メインナビゲーション">
         <a href="#top" className="focus-ring group flex items-center gap-2 rounded-md text-ink">
           <Mark className="h-8 w-8 transition-transform duration-200 group-hover:-rotate-6" />
@@ -56,7 +55,7 @@ export default function Nav() {
           {headerMenu.map((l) => {
             const isActive = active === l.id;
             return (
-              <li key={l.id} className="relative">
+              <li key={l.id} className="relative" onMouseEnter={() => setHovered(l.id)} onMouseLeave={() => setHovered(null)} onFocus={() => setHovered(l.id)} onBlur={() => setHovered(null)}>
                 <a
                   href={`#${l.id}`}
                   aria-current={isActive ? 'location' : undefined}
@@ -66,11 +65,7 @@ export default function Nav() {
                 >
                   {l.label}
                 </a>
-                {isActive && (
-                  <motion.span key={l.id} initial="hidden" animate="show" className="pointer-events-none absolute -inset-x-3 -inset-y-2.5">
-                    <Circle className="h-full w-full text-coral" />
-                  </motion.span>
-                )}
+                <MenuCircle id={l.id} show={hovered ? hovered === l.id : isActive} />
               </li>
             );
           })}
