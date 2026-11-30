@@ -36,7 +36,7 @@ nav a:hover{color:var(--ink)}
 .ph.p1{aspect-ratio:4/3}
 .ph.p2{aspect-ratio:1/1.24}
 .ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 20% 0%,rgba(255,255,255,.35),transparent 62%)}
-.ph img,.card .thumb img,.info .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.ph img,.info .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .tape{position:absolute;z-index:3;width:120px;height:36px;background:rgba(224,199,150,.8);border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .tape.t1{top:-14px;left:28px;transform:rotate(-6deg)}
 .tape.t2{top:-12px;right:34px;transform:rotate(5deg)}
@@ -46,13 +46,11 @@ section{padding:84px 0;position:relative}
 .snum .dot{width:9px;height:9px;border-radius:50%;background:var(--coral)}
 h2{font-size:clamp(26px,3.6vw,40px);letter-spacing:.03em}
 .sub{margin-top:22px;color:var(--soft);max-width:36em;font-size:15.5px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
-.card{background:#fff;border-radius:36px;padding:28px;box-shadow:0 20px 46px -30px rgba(28,43,58,.5);transition:.3s}
-.card:hover{transform:translateY(-6px);box-shadow:0 30px 56px -28px rgba(28,43,58,.55)}
-.card .thumb{aspect-ratio:4/3;border-radius:28px;margin-bottom:22px;overflow:hidden;background:var(--paper2)}
-.card h3{font-size:17px;margin-bottom:8px}
-.card p{font-size:13.5px;color:var(--soft);line-height:1.85}
-.card .cat{display:inline-block;margin-top:16px;font-size:11.5px;letter-spacing:.18em;color:var(--ochre);border:1px solid var(--line);border-radius:999px;padding:4px 14px}
+.coming{margin-top:52px;border:2px dashed rgba(28,43,58,.22);border-radius:44px;padding:70px 40px;text-align:center;background:rgba(255,255,255,.55)}
+.coming .ico{width:74px;height:74px;border-radius:50%;background:var(--paper2);display:grid;place-items:center;margin:0 auto 22px}
+.coming .ico svg{width:32px;height:32px;stroke:var(--ochre)}
+.coming h3{font-size:22px;letter-spacing:.08em;margin-bottom:12px}
+.coming p{font-size:14px;color:var(--soft)}
 .band{background:var(--ink);color:var(--paper);border-radius:52px;padding:70px 60px;margin:0 26px}
 .band h2{color:var(--paper)}
 .band .snum{color:var(--coral)}
@@ -80,7 +78,7 @@ h2{font-size:clamp(26px,3.6vw,40px);letter-spacing:.03em}
 footer{border-top:1px solid var(--line);padding:44px 0 56px;font-size:12.5px;color:var(--soft)}
 .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
 .badge{position:fixed;left:18px;bottom:18px;z-index:60;background:var(--ink);color:var(--paper);font-size:11px;letter-spacing:.1em;border-radius:999px;padding:9px 18px;opacity:.9}
-@media(max-width:860px){nav{display:none}.hero{padding:64px 0 48px}.hero .visual{grid-template-columns:1fr}.cards,.skills,.steps,.info{grid-template-columns:1fr}.band{margin:0 14px;padding:48px 26px;border-radius:36px}.wrap{padding:0 18px}section{padding:60px 0}}
+@media(max-width:860px){nav{display:none}.hero{padding:64px 0 48px}.hero .visual{grid-template-columns:1fr}.skills,.steps,.info{grid-template-columns:1fr}.band{margin:0 14px;padding:48px 26px;border-radius:36px}.wrap{padding:0 18px}section{padding:60px 0}.coming{padding:50px 22px}}
 </style>
 </head>
 <body>
@@ -110,12 +108,11 @@ footer{border-top:1px solid var(--line);padding:44px 0 56px;font-size:12.5px;col
 <section id="shigoto"><div class="wrap">
 <div class="snum"><span class="dot"></span>02 &nbsp;/&nbsp; 仕事</div>
 <h2>つくってきたもの</h2>
-<div class="cards">
-<div class="card"><div class="thumb"><img src="https://inner-api.sg.migoo.shopee.io/inbeeai/api/v1/media/file/1464540261852443.png" alt="堺の刃物工房の包丁と和紙の包み"></div><h3>土屋刃物製作所</h3><p>三代続く堺の刃物工房。包みを開けたときの「しん」とした空気まで、ロゴと包装で支えました。</p><span class="cat">LOGO / PACKAGE</span></div>
-<div class="card"><div class="thumb"><img src="https://inner-api.sg.migoo.shopee.io/inbeeai/api/v1/media/file/1464540296684795.png" alt="路地裏の小さな喫茶店の看板とコーヒーカップ"></div><h3>喫茶 灯</h3><p>路地裏の小さな喫茶店。常連さんの顔を思い浮かべながら、看板とメニューを組んでいます。</p><span class="cat">SIGN / PRINT</span></div>
-<div class="card"><div class="thumb"><img src="https://inner-api.sg.migoo.shopee.io/inbeeai/api/v1/media/file/1464540280259871.png" alt="香舗の線香とパッケージの手ざわり"></div><h3>香舗 ほのか</h3><p>香りの記憶を扱うお店。香りは見えないものだからこそ、パッケージの手ざわりで語りました。</p><span class="cat">BRAND / WEB</span></div>
+<div class="coming">
+<div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v5"/><circle cx="12" cy="16.5" r=".8" fill="currentColor"/><circle cx="12" cy="12" r="9"/></svg></div>
+<h3>現在準備中</h3>
+<p>制作事例は、いま準備しています。<br>公開までもう少しだけお待ちください。</p>
 </div>
-<p class="sub" style="margin-top:34px;font-size:13px">※ここに載せている制作例は、デザイン検討用の仮のものです。</p>
 </div></section>
 
 <div class="band" id="dekiru">
