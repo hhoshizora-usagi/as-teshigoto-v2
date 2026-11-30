@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Zen Maru Gothic";
+    --font-body: "Zen Maru Gothic";
+    --font-mono: ui-monospace;
+    --color-band: oklch(33% 0.045 195);
+    /* Primary — warm ink (Clay primary #0a0a0a, warmed) */
+    --color-primary: oklch(22% 0.014 70);
+    --color-primary-hover: oklch(32% 0.016 70);
+    --color-primary-container: oklch(93% 0.03 85);
+
+    /* Brand accents — taken from the studio palette */
+    --color-teal: oklch(33% 0.045 195);
+    --color-teal-deep: oklch(26% 0.04 195);
+    --color-ochre: oklch(79% 0.13 82);
+    --color-coral: oklch(67% 0.15 33);
+    --color-accent: oklch(67% 0.15 33);
+
+    /* Neutrals — tinted warm (hue ~80) */
+    --color-text-primary: oklch(21% 0.014 70);
+    --color-text-secondary: oklch(40% 0.016 70);
+    --color-text-muted: oklch(50% 0.016 70);
+    --color-bg: oklch(98.4% 0.013 85);
+    --color-surface: oklch(96.4% 0.018 85);
+    --color-surface-card: oklch(94.6% 0.024 86);
+    --color-surface-strong: oklch(91.5% 0.03 86);
+    --color-border: oklch(87% 0.022 82);
+    --color-on-dark: oklch(96% 0.018 85);
+    --color-on-dark-soft: oklch(80% 0.02 190);
+
+    /* Semantic */
+    --color-success: oklch(55% 0.12 145);
+    --color-warning: oklch(72% 0.14 80);
+    --color-error: oklch(55% 0.18 28);
+    --color-info: oklch(50% 0.06 200);
+
+    --shadow-paper: 0 1px 2px oklch(30% 0.03 70 / 0.10), 0 10px 30px -8px oklch(30% 0.04 70 / 0.22);
+
+    /* shadcn HSL bridge */
+    --background: 42 100% 98%;
+    --foreground: 30 10% 11%;
+    --card: 42 70% 96%;
+    --card-foreground: 30 10% 11%;
+    --popover: 42 100% 98%;
+    --popover-foreground: 30 10% 11%;
+    --primary: 30 10% 12%;
+    --primary-foreground: 42 80% 96%;
+    --secondary: 42 50% 93%;
+    --secondary-foreground: 30 10% 12%;
+    --muted: 42 40% 93%;
+    --muted-foreground: 30 8% 38%;
+    --accent: 42 50% 90%;
+    --accent-foreground: 30 10% 12%;
+    --destructive: 8 70% 50%;
+    --destructive-foreground: 42 80% 96%;
+    --border: 40 30% 84%;
+    --input: 40 30% 84%;
+    --ring: 185 40% 25%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text-primary);
+    font-feature-settings: "palt" 1;
+    word-break: auto-phrase;
+    line-break: strict;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, p { text-wrap: pretty; }
+  ::selection { background: var(--color-ochre); color: var(--color-text-primary); }
+}
+
+
+@layer base {
+  /* ---------- A「静寂」: paper-soft monochrome + 藍 (ref: notion) ---------- */
+  .theme-a {
+    --font-display: "Shippori Mincho B1";
+    --font-body: "Zen Kaku Gothic New";
+    --color-primary: oklch(36% 0.1 262);
+    --color-primary-hover: oklch(30% 0.1 262);
+    --color-accent: oklch(36% 0.1 262);
+    --color-band: oklch(27% 0.07 264);
+    --color-text-primary: oklch(21% 0.01 260);
+    --color-text-secondary: oklch(42% 0.01 260);
+    --color-text-muted: oklch(52% 0.008 260);
+    --color-bg: oklch(97.6% 0.004 75);
+    --color-surface: oklch(95.6% 0.005 75);
+    --color-surface-card: oklch(93.5% 0.006 75);
+    --color-surface-strong: oklch(90% 0.006 75);
+    --color-border: oklch(87% 0.006 260);
+    --color-on-dark: oklch(97% 0.006 260);
+    --color-on-dark-soft: oklch(80% 0.03 262);
+    --shadow-paper: 0 1px 2px oklch(25% 0.04 262 / 0.06), 0 6px 18px -8px oklch(25% 0.05 262 / 0.14);
+  }
+  /* ---------- B「光」: photo-led, near-black + coral (ref: nike) ---------- */
+  .theme-b {
+    --font-display: "Dela Gothic One";
+    --font-body: "M PLUS 1p";
+    --color-primary: oklch(17% 0.006 50);
+    --color-primary-hover: oklch(30% 0.008 50);
+    --color-accent: oklch(64% 0.19 33);
+    --color-band: oklch(17% 0.006 50);
+    --color-text-primary: oklch(17% 0.006 50);
+    --color-text-secondary: oklch(38% 0.008 50);
+    --color-text-muted: oklch(50% 0.008 50);
+    --color-bg: oklch(98.8% 0.003 60);
+    --color-surface: oklch(95.8% 0.004 60);
+    --color-surface-card: oklch(93.5% 0.005 60);
+    --color-surface-strong: oklch(90% 0.006 60);
+    --color-border: oklch(88% 0.005 60);
+    --color-on-dark: oklch(98.5% 0.004 60);
+    --color-on-dark-soft: oklch(78% 0.006 60);
+    --shadow-paper: 0 10px 30px -10px oklch(20% 0.03 33 / 0.3);
+  }
+  /* ---------- C「構造」: visible grid, mono labels, cobalt (ref: together.ai) ---------- */
+  .theme-c {
+    --font-display: "IBM Plex Sans JP";
+    --font-body: "IBM Plex Sans JP";
+    --font-mono: "IBM Plex Mono";
+    --color-primary: oklch(19% 0.03 265);
+    --color-primary-hover: oklch(30% 0.04 265);
+    --color-accent: oklch(50% 0.2 263);
+    --color-band: oklch(18% 0.04 266);
+    --color-text-primary: oklch(19% 0.02 265);
+    --color-text-secondary: oklch(40% 0.02 265);
+    --color-text-muted: oklch(50% 0.015 265);
+    --color-bg: oklch(98.6% 0.003 260);
+    --color-surface: oklch(96.4% 0.006 260);
+    --color-surface-card: oklch(94% 0.025 262);
+    --color-surface-strong: oklch(91% 0.01 260);
+    --color-border: oklch(89% 0.008 260);
+    --color-on-dark: oklch(97.5% 0.005 260);
+    --color-on-dark-soft: oklch(74% 0.03 262);
+    --shadow-paper: 0 1px 0 oklch(89% 0.008 260);
+  }
+  .grid-lines {
+    background-image: repeating-linear-gradient(90deg, oklch(90% 0.008 260 / 0.7) 0 1px, transparent 1px calc(100% / 12));
+  }
+}
+
+@layer components {
+  /* paper grain over the whole page — the "made by hand" texture */
+  .grain::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 60;
+    opacity: 0.22;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.35  0 0 0 0 0.3  0 0 0 0 0.22  0 0 0 0.35 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .tategaki { writing-mode: vertical-rl; text-orientation: mixed; }
+  .tape {
+    position: absolute;
+    width: 92px;
+    height: 26px;
+    background: oklch(92% 0.04 88 / 0.78);
+    box-shadow: 0 1px 2px oklch(30% 0.03 70 / 0.12);
+    clip-path: polygon(3% 0, 97% 4%, 100% 50%, 96% 100%, 2% 96%, 0 45%);
+  }
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
+    --tw-ring-color: var(--color-teal);
+    --tw-ring-offset-color: var(--color-bg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
