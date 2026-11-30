@@ -32,14 +32,15 @@ nav a:hover{color:var(--ink)}
 .hero h1 .accent svg{position:absolute;left:-6%;bottom:-12px;width:112%;height:auto}
 .hero p{margin-top:34px;color:var(--soft);max-width:34em;font-size:15.5px}
 .hero .visual{margin-top:60px;display:grid;grid-template-columns:1.5fr 1fr;gap:26px}
-.ph{border-radius:42px;position:relative;overflow:hidden;box-shadow:0 24px 60px -30px rgba(28,43,58,.45)}
-.ph.p1{aspect-ratio:4/3;background:linear-gradient(140deg,#E9DCC4,#C9B48C 55%,#A98C5F)}
-.ph.p2{aspect-ratio:1/1.24;background:linear-gradient(160deg,#DCE3E8,#9FB3C4 60%,#6E8699)}
-.ph::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 20% 0%,rgba(255,255,255,.5),transparent 62%)}
-.tape{position:absolute;width:120px;height:36px;background:rgba(224,199,150,.8);border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.ph{border-radius:42px;position:relative;overflow:hidden;box-shadow:0 24px 60px -30px rgba(28,43,58,.45);background:var(--paper2)}
+.ph.p1{aspect-ratio:4/3}
+.ph.p2{aspect-ratio:1/1.24}
+.ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 20% 0%,rgba(255,255,255,.35),transparent 62%)}
+.ph img,.card .thumb img,.info .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.tape{position:absolute;z-index:3;width:120px;height:36px;background:rgba(224,199,150,.8);border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .tape.t1{top:-14px;left:28px;transform:rotate(-6deg)}
 .tape.t2{top:-12px;right:34px;transform:rotate(5deg)}
-.note{position:absolute;bottom:22px;left:22px;background:var(--paper);border-radius:999px;padding:10px 20px;font-family:"Zen Maru Gothic";font-size:13px;color:var(--soft);box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
+.note{position:absolute;z-index:3;bottom:22px;left:22px;background:var(--paper);border-radius:999px;padding:10px 20px;font-family:"Zen Maru Gothic";font-size:13px;color:var(--soft);box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
 section{padding:84px 0;position:relative}
 .snum{display:inline-flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.3em;color:var(--ochre);font-weight:700;margin-bottom:20px}
 .snum .dot{width:9px;height:9px;border-radius:50%;background:var(--coral)}
@@ -48,10 +49,7 @@ h2{font-size:clamp(26px,3.6vw,40px);letter-spacing:.03em}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
 .card{background:#fff;border-radius:36px;padding:28px;box-shadow:0 20px 46px -30px rgba(28,43,58,.5);transition:.3s}
 .card:hover{transform:translateY(-6px);box-shadow:0 30px 56px -28px rgba(28,43,58,.55)}
-.card .thumb{aspect-ratio:4/3;border-radius:28px;margin-bottom:22px}
-.card .thumb.a{background:linear-gradient(150deg,#EADCC5,#B79F73)}
-.card .thumb.b{background:linear-gradient(150deg,#D8DEE2,#8D9AA6)}
-.card .thumb.c{background:linear-gradient(150deg,#E7D5C6,#B08D78)}
+.card .thumb{aspect-ratio:4/3;border-radius:28px;margin-bottom:22px;overflow:hidden;background:var(--paper2)}
 .card h3{font-size:17px;margin-bottom:8px}
 .card p{font-size:13.5px;color:var(--soft);line-height:1.85}
 .card .cat{display:inline-block;margin-top:16px;font-size:11.5px;letter-spacing:.18em;color:var(--ochre);border:1px solid var(--line);border-radius:999px;padding:4px 14px}
@@ -64,13 +62,13 @@ h2{font-size:clamp(26px,3.6vw,40px);letter-spacing:.03em}
 .skill .no{font-size:11px;letter-spacing:.2em;color:var(--coral);margin-bottom:12px}
 .skill h3{font-size:15.5px;color:var(--paper);margin-bottom:8px}
 .skill p{font-size:12.5px;color:rgba(248,244,235,.65);line-height:1.8}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:52px;counter-reset:s}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:52px}
 .step{position:relative;padding-top:66px}
 .step .num{position:absolute;top:0;left:0;width:52px;height:52px;border-radius:50%;background:var(--paper2);border:1px solid var(--line);display:grid;place-items:center;font-family:"Zen Maru Gothic";font-weight:700;color:var(--ochre)}
 .step h3{font-size:16px;margin-bottom:8px}
 .step p{font-size:13.5px;color:var(--soft);line-height:1.85}
 .info{display:grid;grid-template-columns:1fr 1.2fr;gap:26px;margin-top:52px}
-.info .photo{border-radius:40px;background:linear-gradient(160deg,#E4D8C2,#B49B74);min-height:260px;box-shadow:0 24px 56px -32px rgba(28,43,58,.5)}
+.info .photo{border-radius:40px;overflow:hidden;min-height:260px;background:var(--paper2);box-shadow:0 24px 56px -32px rgba(28,43,58,.5)}
 .info table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}
 .info tr{border-bottom:1px solid var(--line)}
 .info td{padding:16px 6px;vertical-align:top}
@@ -82,15 +80,7 @@ h2{font-size:clamp(26px,3.6vw,40px);letter-spacing:.03em}
 footer{border-top:1px solid var(--line);padding:44px 0 56px;font-size:12.5px;color:var(--soft)}
 .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
 .badge{position:fixed;left:18px;bottom:18px;z-index:60;background:var(--ink);color:var(--paper);font-size:11px;letter-spacing:.1em;border-radius:999px;padding:9px 18px;opacity:.9}
-@media(max-width:860px){
-nav{display:none}
-.hero{padding:64px 0 48px}
-.hero .visual{grid-template-columns:1fr}
-.cards,.skills,.steps,.info{grid-template-columns:1fr}
-.band{margin:0 14px;padding:48px 26px;border-radius:36px}
-.wrap{padding:0 18px}
-section{padding:60px 0}
-}
+@media(max-width:860px){nav{display:none}.hero{padding:64px 0 48px}.hero .visual{grid-template-columns:1fr}.cards,.skills,.steps,.info{grid-template-columns:1fr}.band{margin:0 14px;padding:48px 26px;border-radius:36px}.wrap{padding:0 18px}section{padding:60px 0}}
 </style>
 </head>
 <body>
@@ -106,8 +96,8 @@ section{padding:60px 0}
 <h1>あしたの景色を、<br><span class="accent">手でつくる。<svg viewBox="0 0 300 24" fill="none"><path d="M4 16C60 6 150 5 296 13" stroke="#E2806A" stroke-width="5" stroke-linecap="round"/></svg></span></h1>
 <p>合同会社アスは、大阪・堺の小さなデザイン事務所です。紙の手ざわりも、画面の手ざわりも。誰かの手から、次の誰かの手へ渡っていく形を、ひとつずつ丁寧に描いています。</p>
 <div class="visual">
-<div class="ph p1"><span class="tape t1"></span><span class="note">紙えらびが、すき。</span></div>
-<div class="ph p2"><span class="tape t2"></span><span class="note">いつもの机。</span></div>
+<div class="ph p1"><img src="https://inner-api.sg.migoo.shopee.io/inbeeai/api/v1/media/file/1464540280898348.png" alt="生成りの紙と革の道具が並ぶ作業机"><span class="tape t1"></span><span class="note">紙えらびが、すき。</span></div>
+<div class="ph p2"><img src="https://inner-api.sg.migoo.shopee.io/inbeeai/api/v1/media/file/1464540248867654.png" alt="青みがかった静かな窓辺のデスク"><span class="tape t2"></span><span class="note">いつもの机。</span></div>
 </div>
 </div></div>
 
@@ -121,9 +111,9 @@ section{padding:60px 0}
 <div class="snum"><span class="dot"></span>02 &nbsp;/&nbsp; 仕事</div>
 <h2>つくってきたもの</h2>
 <div class="cards">
-<div class="card"><div class="thumb a"></div><h3>土屋刃物製作所</h3><p>三代続く堺の刃物工房。包みを開けたときの「しん」とした空気まで、ロゴと包装で支えました。</p><span class="cat">LOGO / PACKAGE</span></div>
-<div class="card"><div class="thumb b"></div><h3>喫茶 灯</h3><p>路地裏の小さな喫茶店。常連さんの顔を思い浮かべながら、看板とメニューを組んでいます。</p><span class="cat">SIGN / PRINT</span></div>
-<div class="card"><div class="thumb c"></div><h3>香舗 ほのか</h3><p>香りの記憶を扱うお店。香りは見えないものだからこそ、パッケージの手ざわりで語りました。</p><span class="cat">BRAND / WEB</span></div>
+<div class="card"><div class="thumb"><img src="https://inner-api.sg.migoo.shopee.io/inbeeai/api/v1/media/file/1464540261852443.png" alt="堺の刃物工房の包丁と和紙の包み"></div><h3>土屋刃物製作所</h3><p>三代続く堺の刃物工房。包みを開けたときの「しん」とした空気まで、ロゴと包装で支えました。</p><span class="cat">LOGO / PACKAGE</span></div>
+<div class="card"><div class="thumb"><img src="https://inner-api.sg.migoo.shopee.io/inbeeai/api/v1/media/file/1464540296684795.png" alt="路地裏の小さな喫茶店の看板とコーヒーカップ"></div><h3>喫茶 灯</h3><p>路地裏の小さな喫茶店。常連さんの顔を思い浮かべながら、看板とメニューを組んでいます。</p><span class="cat">SIGN / PRINT</span></div>
+<div class="card"><div class="thumb"><img src="https://inner-api.sg.migoo.shopee.io/inbeeai/api/v1/media/file/1464540280259871.png" alt="香舗の線香とパッケージの手ざわり"></div><h3>香舗 ほのか</h3><p>香りの記憶を扱うお店。香りは見えないものだからこそ、パッケージの手ざわりで語りました。</p><span class="cat">BRAND / WEB</span></div>
 </div>
 <p class="sub" style="margin-top:34px;font-size:13px">※ここに載せている制作例は、デザイン検討用の仮のものです。</p>
 </div></section>
@@ -155,7 +145,7 @@ section{padding:60px 0}
 <div class="snum"><span class="dot"></span>05 &nbsp;/&nbsp; 事務所</div>
 <h2>大阪・堺の、小さな机から。</h2>
 <div class="info">
-<div class="photo"></div>
+<div class="photo"><img src="https://inner-api.sg.migoo.shopee.io/inbeeai/api/v1/media/file/1464540258042662.png" alt="小さなデスクと資料が置かれた制作の現場"></div>
 <table><tbody>
 <tr><td>社名</td><td>合同会社アス</td></tr>
 <tr><td>代表</td><td>藤島 大地</td></tr>
