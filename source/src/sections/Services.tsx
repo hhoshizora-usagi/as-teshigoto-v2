@@ -26,8 +26,6 @@ export default function Services() {
       >
         <div className="col-span-12 md:col-span-4">
           <div className="flex items-baseline gap-3 font-body text-xs font-medium tracking-[0.18em] text-on-dark-soft">
-            <span className="font-display text-sm tracking-normal text-ochre">03</span>
-            <span className="h-px w-8 translate-y-[-3px] bg-[oklch(80%_0.02_190_/_0.4)]" />
             <span>SERVICES ／ できること</span>
           </div>
           <h2 className="mt-6 font-display text-[clamp(1.75rem,3.4vw,2.6rem)] font-bold leading-[1.4]">
