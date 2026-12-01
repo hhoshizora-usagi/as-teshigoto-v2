@@ -11,6 +11,10 @@ const services = [
   { no: '05', img: 'sign', title: '看板・サイン', body: 'お店の顔になる看板や、店内の案内サインまで。まちの景色になじむものを。', tags: ['看板', '店内サイン'] },
 ];
 
+// 絵の位置：'right'（右側）または 'left'（左側）。左側版は designs/teshigoto-v2-illust-left.html
+const ILLUST_SIDE: 'left' | 'right' = 'right';
+const right = ILLUST_SIDE === 'right';
+
 export default function Services() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-80px' });
@@ -44,7 +48,9 @@ export default function Services() {
           {services.map((s) => (
             <li
               key={s.no}
-              className="group grid grid-cols-[3.5rem_1fr] gap-x-4 rounded-[28px] px-3 py-6 transition-colors duration-200 hover:bg-[oklch(26%_0.04_195_/_0.55)] md:grid-cols-[5rem_1fr_auto] md:px-6"
+              className={`group grid gap-x-4 rounded-[28px] px-3 py-6 transition-colors duration-200 hover:bg-[oklch(26%_0.04_195_/_0.55)] md:px-6 ${
+                right ? 'grid-cols-[1fr_3.5rem] md:grid-cols-[1fr_auto_4.5rem] md:gap-x-6' : 'grid-cols-[3.5rem_1fr] md:grid-cols-[5rem_1fr_auto]'
+              }`}
             >
               <img
                 src={serviceIllust[s.img]}
@@ -53,13 +59,13 @@ export default function Services() {
                 width={64}
                 height={64}
                 loading="lazy"
-                className="h-14 w-14 rounded-[18px] object-cover shadow-[0_6px_16px_-8px_rgb(0_0_0_/_0.5)] ring-1 ring-[oklch(80%_0.02_190_/_0.25)] transition-transform duration-300 group-hover:-rotate-3 md:h-16 md:w-16 md:rounded-[20px]"
+                className={`${right ? 'col-start-2 row-start-1 justify-self-end md:col-start-3 group-hover:rotate-3' : 'group-hover:-rotate-3'} h-14 w-14 rounded-[18px] object-cover shadow-[0_6px_16px_-8px_rgb(0_0_0_/_0.5)] ring-1 ring-[oklch(80%_0.02_190_/_0.25)] transition-transform duration-300 md:h-16 md:w-16 md:rounded-[20px]`}
               />
-              <div>
+              <div className={right ? 'col-start-1 row-start-1' : ''}>
                 <h3 className="font-display text-[1.3rem] font-bold leading-[1.4]">{s.title}</h3>
                 <p className="mt-2 max-w-[34em] font-body text-[0.9375rem] leading-[1.9] text-on-dark-soft">{s.body}</p>
               </div>
-              <ul className="col-start-2 mt-4 flex flex-wrap content-start items-start self-start gap-2 md:col-start-3 md:mt-1 md:max-w-[13rem] md:justify-end">
+              <ul className={`${right ? 'col-start-1 row-start-2 md:col-start-2 md:row-start-1' : 'col-start-2 md:col-start-3'} mt-4 flex flex-wrap content-start items-start self-start gap-2 md:mt-1 md:max-w-[13rem] md:justify-end`}>
                 {s.tags.map((t) => (
                   <li key={t} className="rounded-full border border-[oklch(80%_0.02_190_/_0.4)] px-3 py-1 font-body text-xs text-on-dark">
                     {t}
