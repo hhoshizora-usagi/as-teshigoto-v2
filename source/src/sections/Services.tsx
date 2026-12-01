@@ -1,13 +1,14 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { sectionReveal } from '@/lib/motion';
+import { serviceIllust } from '@/lib/images-services';
 
 const services = [
-  { no: '01', title: 'ブランドのかたちづくり', body: 'お店や会社の「らしさ」を、ロゴやマーク、色や書体のルールにまとめます。', tags: ['ロゴ', 'シンボルマーク', 'ブランドガイド'] },
-  { no: '02', title: '印刷物のデザイン', body: '名刺やショップカードから、チラシ、ポスター、パンフレットまで。紙えらびからご相談ください。', tags: ['名刺', 'チラシ', 'ポスター', '冊子'] },
-  { no: '03', title: 'パッケージ', body: '手に取ったときの重さや手ざわりまで考えて、売り場で選ばれる箱やラベルをつくります。', tags: ['箱', 'ラベル', '包装紙'] },
-  { no: '04', title: 'ウェブサイト', body: '更新しやすく、ちゃんと伝わるサイトを。写真や文章づくりもいっしょに進めます。', tags: ['コーポレートサイト', 'お店のサイト'] },
-  { no: '05', title: '看板・サイン', body: 'お店の顔になる看板や、店内の案内サインまで。まちの景色になじむものを。', tags: ['看板', '店内サイン'] },
+  { no: '01', img: 'brand', title: 'ブランドのかたちづくり', body: 'お店や会社の「らしさ」を、ロゴやマーク、色や書体のルールにまとめます。', tags: ['ロゴ', 'シンボルマーク', 'ブランドガイド'] },
+  { no: '02', img: 'print', title: '印刷物のデザイン', body: '名刺やショップカードから、チラシ、ポスター、パンフレットまで。紙えらびからご相談ください。', tags: ['名刺', 'チラシ', 'ポスター', '冊子'] },
+  { no: '03', img: 'package', title: 'パッケージ', body: '手に取ったときの重さや手ざわりまで考えて、売り場で選ばれる箱やラベルをつくります。', tags: ['箱', 'ラベル', '包装紙'] },
+  { no: '04', img: 'web', title: 'ウェブサイト', body: '更新しやすく、ちゃんと伝わるサイトを。写真や文章づくりもいっしょに進めます。', tags: ['コーポレートサイト', 'お店のサイト'] },
+  { no: '05', img: 'sign', title: '看板・サイン', body: 'お店の顔になる看板や、店内の案内サインまで。まちの景色になじむものを。', tags: ['看板', '店内サイン'] },
 ];
 
 export default function Services() {
@@ -43,9 +44,17 @@ export default function Services() {
           {services.map((s) => (
             <li
               key={s.no}
-              className="group grid grid-cols-[3rem_1fr] gap-x-4 rounded-[28px] px-3 py-6 transition-colors duration-200 hover:bg-[oklch(26%_0.04_195_/_0.55)] md:grid-cols-[4rem_1fr_auto] md:px-6"
+              className="group grid grid-cols-[3.5rem_1fr] gap-x-4 rounded-[28px] px-3 py-6 transition-colors duration-200 hover:bg-[oklch(26%_0.04_195_/_0.55)] md:grid-cols-[5rem_1fr_auto] md:px-6"
             >
-              <span aria-hidden="true" className="mt-[0.7rem] ml-4 block h-2.5 w-2.5 rounded-full bg-ochre" />
+              <img
+                src={serviceIllust[s.img]}
+                alt=""
+                aria-hidden="true"
+                width={64}
+                height={64}
+                loading="lazy"
+                className="h-14 w-14 rounded-[18px] object-cover shadow-[0_6px_16px_-8px_rgb(0_0_0_/_0.5)] ring-1 ring-[oklch(80%_0.02_190_/_0.25)] transition-transform duration-300 group-hover:-rotate-3 md:h-16 md:w-16 md:rounded-[20px]"
+              />
               <div>
                 <h3 className="font-display text-[1.3rem] font-bold leading-[1.4]">{s.title}</h3>
                 <p className="mt-2 max-w-[34em] font-body text-[0.9375rem] leading-[1.9] text-on-dark-soft">{s.body}</p>
