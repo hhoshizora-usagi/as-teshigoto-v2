@@ -45,7 +45,7 @@ export default function Services() {
               key={s.no}
               className="group grid grid-cols-[3rem_1fr] gap-x-4 rounded-[28px] px-3 py-6 transition-colors duration-200 hover:bg-[oklch(26%_0.04_195_/_0.55)] md:grid-cols-[4rem_1fr_auto] md:px-6"
             >
-              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[oklch(26%_0.04_195)] font-display text-base text-ochre">{s.no}</span>
+              <span aria-hidden="true" className="mt-[0.7rem] ml-4 block h-2.5 w-2.5 rounded-full bg-ochre" />
               <div>
                 <h3 className="font-display text-[1.3rem] font-bold leading-[1.4]">{s.title}</h3>
                 <p className="mt-2 max-w-[34em] font-body text-[0.9375rem] leading-[1.9] text-on-dark-soft">{s.body}</p>
