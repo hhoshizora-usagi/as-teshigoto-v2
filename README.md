@@ -1,6 +1,18 @@
 # as-teshigoto-v2
 合同会社アス｜手しごと（ブラッシュアップ版・丸み調整）デザイン
 
+## WordPress 子テーマ v3.0（2026-12-04）
+- `wordpress-v3/seeed_tcd105_child_asu_v3.0.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
+- `wordpress-v3/seeed_tcd105_child_asu/` … 子テーマの中身（文章は `template-asu.php` の上のほうにまとめてあります）
+- `wordpress-v3/preview.html` … ブラウザで見られる確認用ページ
+
+### v3.0 で変わったところ
+- デザインを作り直しました：白と金色を基本に、写真を大きく使うレイアウト
+- ヒーロー：2枚の写真を斜めに組み合わせ、明朝体のキャッチコピーを中央に
+- About us／Point（写真が丸く入った3つの理由、2つめは写真を横いっぱいに）／Service（10この線アイコン、クリックでくわしい説明）／Price／Pickup／Flow／Company／Contact
+- 写真・イラスト9点を新しく作成（写真はイメージです）
+- v2.0（手しごとデザイン）は `wordpress/` にそのまま残しています
+
 ## WordPress 子テーマ v2.0（2026-12-04）
 - `wordpress/seeed_tcd105_child_asu_v2.0.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」でそのまま入れられます（親テーマ：SEEED／seeed_tcd105）
 - `wordpress/seeed_tcd105_child_asu/` … 子テーマの中身（文章は `template-asu.php` の上のほうにまとめてあります）
