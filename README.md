@@ -1,6 +1,10 @@
 # as-teshigoto-v2
 合同会社アス｜手しごと（ブラッシュアップ版・丸み調整）デザイン
 
+## カラーパレット候補（2026-12-04）
+- `palettes/index.html` … 5案の一覧（A 藍と朱／B 手しごとの色／C 深緑とテラコッタ／D 墨とコーラル／E 灰桜とプラム）
+- `palettes/a-ai.html` など … v3.0 の色だけを入れ替えたページ（写真は v3.0 のまま）
+
 ## WordPress 子テーマ v3.0（2026-12-04）
 - `wordpress-v3/seeed_tcd105_child_asu_v3.0.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
 - `wordpress-v3/seeed_tcd105_child_asu/` … 子テーマの中身（文章は `template-asu.php` の上のほうにまとめてあります）
