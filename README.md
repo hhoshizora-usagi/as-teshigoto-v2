@@ -1,6 +1,15 @@
 # as-teshigoto-v2
 合同会社アス｜手しごと（ブラッシュアップ版・丸み調整）デザイン
 
+## WordPress 子テーマ v3.3（2026-12-04）代表のひとこと削除・サービス写真
+- `wordpress-v3.3/seeed_tcd105_child_asu_v3.3.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
+- `wordpress-v3.3/preview.html` … ブラウザで見られる確認用ページ
+
+### v3.3 で変わったところ
+- About の「代表 藤島 大地」さんのひとことを削除
+- Service の10項目を、線のアイコンからオリジナルの写真に差し替え（`asu/img/service-*.jpg`／墨の背景にコーラルを1色だけ入れた、統一した写真）
+- 「くわしく見る」の小窓にも同じ写真を表示
+
 ## WordPress 子テーマ v3.2（2026-12-04）写真をオリジナルに差し替え
 - `wordpress-v3.2/seeed_tcd105_child_asu_v3.2.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
 - `wordpress-v3.2/preview.html` … ブラウザで見られる確認用ページ
