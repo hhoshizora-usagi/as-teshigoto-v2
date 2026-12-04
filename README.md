@@ -1,6 +1,33 @@
 # as-teshigoto-v2
 合同会社アス｜手しごと（ブラッシュアップ版・丸み調整）デザイン
 
+## WordPress 子テーマ v3.4（2026-12-04）サービスの個別ページ
+- `wordpress-v3.4/seeed_tcd105_child_asu_v3.4.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
+- `wordpress-v3.4/preview/index.html` … ブラウザで見られる確認用ページ（`preview/service/` に一覧と10ページ）
+
+### v3.4 で変わったところ
+- Service の写真を押すと、くわしいページに移動（例：`/service/logo/`、`/service/web/`）
+- サービス一覧ページ（`/service/`）を追加。トップの Service の下に「サービス一覧を見る」ボタン
+- くわしいページ：写真・説明・「こんな方におすすめです」・料金のめやす（名刺／パンフレット／ホームページ）・前後のサービス・ほかのサービス
+- WordPress で固定ページを作らなくても、テーマだけで表示されます
+- 文章と写真の一覧を `inc/asu-content.php` に、ヘッダー・フッターを `parts/` にまとめました
+
+### サービスのアドレス
+| サービス | アドレス |
+|---|---|
+| ロゴマーク | /service/logo/ |
+| 名刺 | /service/card/ |
+| リーフレット | /service/leaflet/ |
+| パンフレット | /service/brochure/ |
+| 看板 | /service/signboard/ |
+| 展示会ツール | /service/exhibition/ |
+| ノベルティ | /service/novelty/ |
+| ホームページ | /service/web/ |
+| 写真撮影 | /service/photo/ |
+| 動画 | /service/movie/ |
+
+※ もしサービスのページが「見つかりません」になるときは、WordPress の「設定 → パーマリンク」を開いて、何も変えずに「変更を保存」を押してください。
+
 ## WordPress 子テーマ v3.3（2026-12-04）代表のひとこと削除・サービス写真
 - `wordpress-v3.3/seeed_tcd105_child_asu_v3.3.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
 - `wordpress-v3.3/preview.html` … ブラウザで見られる確認用ページ
