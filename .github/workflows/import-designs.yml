@@ -1,0 +1,31 @@
+name: Import design files
+
+on:
+  workflow_dispatch:
+    inputs:
+      archive_url:
+        description: Temporary URL of the design archive (.tar.gz)
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and extract archive
+        env:
+          ARCHIVE_URL: ${{ inputs.archive_url }}
+        run: |
+          curl -fsSL "$ARCHIVE_URL" -o /tmp/designs.tar.gz
+          tar -xzf /tmp/designs.tar.gz -C .
+          git status --short | head -50
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "WordPress子テーマ v3.3：代表のひとことを削除、サービス10項目をオリジナル写真に"
+          git push
