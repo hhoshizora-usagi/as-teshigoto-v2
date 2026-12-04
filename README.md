@@ -1,6 +1,16 @@
 # as-teshigoto-v2
 合同会社アス｜手しごと（ブラッシュアップ版・丸み調整）デザイン
 
+## WordPress 子テーマ v3.5（2026-12-04）短い線を削除
+- `wordpress-v3.5/seeed_tcd105_child_asu_v3.5.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
+- `wordpress-v3.5/preview/index.html` … ブラウザで見られる確認用ページ
+
+### v3.5 で変わったところ
+- セクションの見出し（About us・Point・Service など）の下の短い線を削除
+- サービスのページの上の帯の見出し、説明文の下の短い線を削除
+- メニューにカーソルを合わせたとき・いま見ている場所に出ていた短い下線を削除（文字の色の変化は残しています）
+- ヒーローの「Scroll」の下の短い線を削除
+
 ## WordPress 子テーマ v3.4（2026-12-04）サービスの個別ページ
 - `wordpress-v3.4/seeed_tcd105_child_asu_v3.4.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
 - `wordpress-v3.4/preview/index.html` … ブラウザで見られる確認用ページ（`preview/service/` に一覧と10ページ）
