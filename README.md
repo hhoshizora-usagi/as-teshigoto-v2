@@ -1,6 +1,15 @@
 # as-teshigoto-v2
 合同会社アス｜手しごと（ブラッシュアップ版・丸み調整）デザイン
 
+## WordPress 子テーマ v3.1（2026-12-04）カラーパレットD に決定
+- `wordpress-v3.1/seeed_tcd105_child_asu_v3.1.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
+- `wordpress-v3.1/seeed_tcd105_child_asu/` … 子テーマの中身（色は `asu/css/asu.css` の先頭、文章は `template-asu.php` の上のほうにまとめてあります）
+- `wordpress-v3.1/preview.html` … ブラウザで見られる確認用ページ
+
+### v3.1 で変わったところ
+- 色をカラーパレットD「墨とコーラル」に（メイン：墨 #2b2b2b／差し色：コーラル #c8472f／うす色 #fbece8／背景 #f5f4f2／文字 #1e1e1e）
+- 写真・イラスト10点を、墨とコーラルに合わせて作り直し（写真はイメージです）
+
 ## カラーパレット候補（2026-12-04）
 - `palettes/index.html` … 5案の一覧（A 藍と朱／B 手しごとの色／C 深緑とテラコッタ／D 墨とコーラル／E 灰桜とプラム）
 - `palettes/a-ai.html` など … v3.0 の色だけを入れ替えたページ（写真は v3.0 のまま）
