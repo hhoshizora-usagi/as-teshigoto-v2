@@ -1,6 +1,33 @@
 # as-teshigoto-v2
 合同会社アス｜手しごと（ブラッシュアップ版・丸み調整）デザイン
 
+## v4.0 複数ページ版（2026-12-08）※ 子テーマではなく、そのまま開けるHTML
+- `site-v4/index.html` … トップページ（フォルダごとダウンロードして、ブラウザで開けば全ページ見られます）
+- GitHub Pages：https://hhoshizora-usagi.github.io/as-teshigoto-v2/site-v4/
+
+### ページの構成（全21ページ）
+| ページ | ファイル |
+|---|---|
+| トップ（About us・Point・Service・Pickup） | site-v4/index.html |
+| サービス一覧／10のサービス | site-v4/service/index.html ／ site-v4/service/○○/index.html |
+| 料金 | site-v4/price/index.html |
+| おすすめ一覧／セット割／採用まるごとプラン | site-v4/pickup/index.html ／ pickup/set/ ／ pickup/recruit/ |
+| ご利用の流れ | site-v4/flow/index.html |
+| 会社概要 | site-v4/company/index.html |
+| お問い合わせ（フォームつき） | site-v4/contact/index.html |
+| サイトマップ | site-v4/sitemap/index.html |
+| プライバシーポリシー（仮） | site-v4/privacy/index.html |
+
+### v4.0 で変わったところ
+- 1枚ページから、Forestaのような複数ページの構成に（いままでの内容は削らずに、それぞれのページへ移動）
+- メニューを Service／Price／Pickup／Flow／Company＋Contact に
+- 「ホームページ」を「WEBサイト」に変更。WEBサイトのページに「WEBサイト制作」と「保守・運用」の内容を追加
+- 会社概要を別ページに（アスについて・会社の情報・ご来所について・地図）
+- おすすめ（セット割・採用まるごとプラン）にそれぞれのページを追加
+- お問い合わせページにフォームを追加（確認用：送信するとメールソフトが開きます）
+- すべてのページの下に「Company／Contact」へのリンクの帯
+- 画像・CSS・JS は `site-v4/asu/` にまとめています
+
 ## WordPress 子テーマ v3.5（2026-12-04）短い線を削除
 - `wordpress-v3.5/seeed_tcd105_child_asu_v3.5.zip` … 「外観 → テーマ → 新規追加 → テーマのアップロード」で入れられます（親テーマ：SEEED／seeed_tcd105）
 - `wordpress-v3.5/preview/index.html` … ブラウザで見られる確認用ページ
