@@ -1,6 +1,18 @@
 # as-teshigoto-v2
 合同会社アス｜手しごと（ブラッシュアップ版・丸み調整）デザイン
 
+## v5.2 写真の方向 3パターン（2026-12-10）※ そのまま開けるHTML
+文章・ページの作り・色は v5.1 と同じで、写真の方向だけを変えた3案です（全21ページずつ）。
+
+| 案 | フォルダ | GitHub Pages | 写真の方向 |
+|---|---|---|---|
+| 案A | `site-v5.2-a/` | https://hhoshizora-usagi.github.io/as-teshigoto-v2/site-v5.2-a/ | 白とうすいコーラルの、明るくあたたかい写真（v5.1 と同じ写真） |
+| 案B | `site-v5.2-b/` | https://hhoshizora-usagi.github.io/as-teshigoto-v2/site-v5.2-b/ | 墨を多めにした、静かで落ち着いた写真（v4.0 の写真をもとに、堺に結びつく4枚を作り直し） |
+| 案C | `site-v5.2-c/` | https://hhoshizora-usagi.github.io/as-teshigoto-v2/site-v5.2-c/ | 写真のかわりに、墨とコーラルの線画イラスト20点 |
+
+- 3案のトップをならべた画像：`screenshots/v5.2-3patterns-top-pc.jpg`
+- 画像はすべてAIで作った仮のイメージ（人の顔なし・読める文字なし・実在のブランドなし）
+
 ## v5.1 堺の言葉と写真を外した版（2026-12-10）※ そのまま開けるHTML
 - `site-v5.1/index.html` … トップページ（全21ページ、構成は v5.0 と同じ）
 - GitHub Pages：https://hhoshizora-usagi.github.io/as-teshigoto-v2/site-v5.1/
